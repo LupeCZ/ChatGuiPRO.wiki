@@ -1,5 +1,5 @@
 You can set basic configuration in file config.yml.
-`
+```
 options:
   prefix: §0§l[§b§lChatGuiPRO§0§l] 
   language: en 
@@ -50,7 +50,7 @@ blockedwords:
 - bitch
 - fuck
 - motherfucker
-`
+```
  `prefix: §0§l[§b§lChatGuiPRO§0§l]`
 Set the prefix shown in messages under tag <prefix>.
  ` language: en  `
