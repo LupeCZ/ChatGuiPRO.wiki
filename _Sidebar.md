@@ -6,7 +6,8 @@
 * [Commands][skriptcommands]
 
 # Configuration
-* [config][breakersettings]
+* [config][configsettings]
 
 
 [Configsettings]: https://github.com/LupeCZ/ChatGuiPRO/wiki/config.yml
+[skriptrequirements]: https://github.com/LupeCZ/ChatGuiPRO/wiki/requirements
