@@ -114,7 +114,7 @@ This is format of custom privatemessage - which message will come to player - in
     receiver: '§bMessage to player <sender>: <message>'  
 `
 This is format of custom privatemessage - which message will come to player - in command /msg <player> is player who sent message.  
-` 
+```
 blockedwords:
 - pica
 - whore
@@ -130,5 +130,5 @@ blockedwords:
 - bitch
 - fuck
 - motherfucker
-`
+```
 This is list of blockedwords - in chatguifree better known as "vulgar".  
