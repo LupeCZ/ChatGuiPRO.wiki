@@ -52,8 +52,8 @@ blockedwords:
 - motherfucker
 ```
  `prefix: §0§l[§b§lChatGuiPRO§0§l]`
-Set the prefix shown in messages under tag <prefix>.```
- ` language: en  ````
+Set the prefix shown in messages under tag <prefix>.`
+ ` language: en  `
 set the locale - you can use anything but it must be file in ChatGuiPRO/locales.```
 For example, if do you want to add pl locale, just create file locales/pl.yml, copy english file, rewrite it and then set language to pl.
  ` config_version: 1.0. `
