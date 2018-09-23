@@ -4,6 +4,7 @@
 * [Settings][configsettings]
 * [Update][skriptupdate]
 * [Commands][skriptcommands]
+* [Import from ChatGuiFREE][skriptimport]
 
 # Configuration
 * [config][configsettings]
@@ -14,3 +15,4 @@
 [skriptinstall]: https://github.com/LupeCZ/ChatGuiPRO/wiki/Installation
 [skriptupdate]: https://github.com/LupeCZ/ChatGuiPRO/wiki/Update
 [skriptcommands]: https://github.com/LupeCZ/ChatGuiPRO/wiki/Commands
+[skriptimport]: https://github.com/LupeCZ/ChatGuiPRO/wiki/Import
