@@ -1,7 +1,7 @@
 You can use all commands of ChatGuiPRO, but commands /addword and /removeword were removed because you can set this in config.yml.  
 To earn permission to use these Commands, you must set your group's permission use admincommands to true.  
 There is one New big Command and few of smaller.  
-/chgpro <arg> <arg> <arg> <arg>  
+/chgpro < arg > < arg > < arg > < arg >  
 You can use this Command for these:  
 ● /chgpro group set <player> <group> - This command set player's group to argument. This require permission setgroup  
 ● /chgpro makenew group <group> [-i] [inheritance group] - This command make New group. If optimals tags are set, you can make them as inheritanced.  
