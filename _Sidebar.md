@@ -10,4 +10,4 @@
 
 
 [Configsettings]: https://github.com/LupeCZ/ChatGuiPRO/wiki/config.yml
-[skriptrequirements]: https://github.com/LupeCZ/ChatGuiPRO/wiki/Requirements
+[skriptreq]: https://github.com/LupeCZ/ChatGuiPRO/wiki/Requirements
