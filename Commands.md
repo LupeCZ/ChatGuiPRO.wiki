@@ -10,7 +10,7 @@ Groups with inheritances can be edited later.
 ● /chgpro makenew controlquestion <name> - create New controlquestion type (for example lucky number, favourite food...)  
 ● /chgpro updateconfig - if you download New version of ChatGuiPro, you can use config updater - it will download New. SK file with Command to update config and then it will be deleted. Its good because you always have actually version WITHOUT reinstall.  
 MAKE SURE YOU HAVE LATEST VERSION OF .SK FILE BEFORE USE THIS!  
-●/chgpro solveproblems - solve all problems. Require permission to checkproblems 
+●/chgpro solveproblems - solve all problems. Require permission to checkproblems  
 ●/chgpro checkproblems - you will see all problems, for example badcommands  
 ●/setsecpass <password> <password again> - set second password  
 ●/changespass <old> <new> - change second password if its already set  
