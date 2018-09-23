@@ -1,4 +1,4 @@
-**# Import from ChatGuiFree**  
+## Import from ChatGuiFree
 If do you want to use ChatGuiPRO, you must delete free version at first. If do you want to use settings of ChatGuiFree, execute command /chgpro import and check console.  
 ```  
 > [20:29:32 INFO]: LupeCZ_: /chgpro import  
