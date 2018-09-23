@@ -63,7 +63,7 @@ This is default group - the group which will have player on first join or if he 
 `
   doubleverification:
     type: 2passwords  
-`
+`  
 Type of doubleverification.  
 
 
