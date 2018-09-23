@@ -12,8 +12,6 @@ options:
     controlfly: 'true'
     controlgamemode: 'false'
     disablegamemode: 'true'
-    controlgodmode: 'true'
-    disablegodmode: 'false'
     disablefly: 'false'
   protect:
     others:
@@ -65,5 +63,72 @@ This is default group - the group which will have player on first join or if he 
     type: 2passwords  
 `  
 Type of doubleverification.  
-
-
+`
+    timeout: '6'  
+`
+Time in seconds after kick when player didnt complete doubleverification.  
+`
+  onjoin:
+    controlfly: 'true'`  
+Controlfly allow staffs to see player which joined with fly.  
+`
+    controlgamemode: 'true'`  
+Controlfly allow staffs to see player which joined with gamemode.  
+`
+    disablegamemode: 'true'`  
+If disablegamemode is set to true, gamemode of player will be set to survival on join.  
+`
+    disablefly: 'true'`  
+If disablefly is set to true, gamemode of player will be turn off on join.  
+`
+  protect:
+    others:
+      privatemessages: 'true'  
+`
+This value allow ChatGuiPRO to control privatemessages and detect vulgar or ads.  
+`
+  protect:
+    chat:
+      spam: 'true'  
+`
+This value allow ChatGuiPRO to control chat and detect spamming.  
+`
+      badwords: 'true'  
+`
+This value allow ChatGuiPRO to control chat and detect badwords (in ChatGuiPRO is badwords vulgar).  
+`
+      ad: 'true'  
+`
+This value allow ChatGuiPRO to control chat and detect ads.  
+`
+      adwords: 'true'  
+`
+This value allow ChatGuiPRO to control chat and detect ads with words.  
+`
+format:
+  msg:
+    player: '§bMessage from player <sender>: <message>'  
+`
+This is format of custom privatemessage - which message will come to player - in command /msg <player> is player argument.
+`
+    receiver: '§bMessage to player <sender>: <message>'  
+`
+This is format of custom privatemessage - which message will come to player - in command /msg <player> is player who sent message.  
+` 
+blockedwords:
+- pica
+- whore
+- kokot
+- zmrd
+- dement
+- kurva
+- kunda
+- debil
+- picovina
+- shit
+- krypl
+- bitch
+- fuck
+- motherfucker
+`
+This is list of blockedwords - in chatguifree better known as "vulgar".  
