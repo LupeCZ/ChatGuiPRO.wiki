@@ -21,3 +21,5 @@ This import will import you:
 * Setting of vulgar protection (disable/enable) - now known as "blockedwords"
 * Setting of signs protection (disable/enable)
 * Setting of privatemessages protection (disable/enable)
+
+This action require permission to use admincommands. 
