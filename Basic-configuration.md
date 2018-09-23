@@ -80,39 +80,39 @@ If disablegamemode is set to true, gamemode of player will be set to survival on
 `
     disablefly: 'true'`  
 If disablefly is set to true, gamemode of player will be turn off on join.  
-`
-  protect:
-    others:
+```
+  protect:  
+    others:  
       privatemessages: 'true'  
-`
+```
 This value allow ChatGuiPRO to control privatemessages and detect vulgar or ads.  
-`
-  protect:
-    chat:
+```
+  protect:  
+    chat:  
       spam: 'true'  
-`
+```
 This value allow ChatGuiPRO to control chat and detect spamming.  
-`
+```
       badwords: 'true'  
-`
+```
 This value allow ChatGuiPRO to control chat and detect badwords (in ChatGuiPRO is badwords vulgar).  
-`
+```
       ad: 'true'  
-`
+```
 This value allow ChatGuiPRO to control chat and detect ads.  
-`
+```
       adwords: 'true'  
-`
+```
 This value allow ChatGuiPRO to control chat and detect ads with words.  
-`
+```
 format:
   msg:
     player: '§bMessage from player <sender>: <message>'  
-`
+```
 This is format of custom privatemessage - which message will come to player - in command /msg <player> is player argument.
-`
+```
     receiver: '§bMessage to player <sender>: <message>'  
-`
+```
 This is format of custom privatemessage - which message will come to player - in command /msg <player> is player who sent message.  
 ```
 blockedwords:
